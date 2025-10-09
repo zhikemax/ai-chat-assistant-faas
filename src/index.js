@@ -237,7 +237,7 @@ basekit.addField({
             tooltips: [{
                 type: 'link',
                 text: '如何获取 API 密钥',
-                link: 'https://aimaxhug.com',
+                link: 'https://zhikemax.feishu.cn/wiki/L26mwubn8i5c65kYgSocKVNenpd',
             }], //增加提示信息
             icon: {
                 light: 'https://lf3-static.bytednsdoc.com/obj/eden-cn/eqgeh7upeubqnulog/chatbot.svg',
